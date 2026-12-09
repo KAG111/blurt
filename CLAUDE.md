@@ -51,6 +51,11 @@ it and give the exact URL — e.g. "Merged PR #9: https://github.com/KAG111/blur
 If CI is red, there are unresolved review comments, or a merge conflict exists, fix it
 first (or ask the user, if the fix isn't obvious) rather than merging regardless.
 
+Every single time you tell the user to merge — not just the first time a PR is
+mentioned, but any later reminder, status update, or "that one's ready too" — restate
+the full URL again. Never say something like "merge it when ready" or "that PR's still
+open" without the link right there; the user shouldn't have to scroll back to find it.
+
 ## Architecture
 
 This is a **single static HTML file with no build step**: `index.html` (~6,400 lines)
